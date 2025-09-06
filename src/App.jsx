@@ -1,4 +1,3 @@
-import Showcase from "./showcase";
 import Header from "./header";
 import Aav from "./aav";
 import Chegirma from "./chegirma"
@@ -6,8 +5,6 @@ import New from "./new";
 import Product from "./product"
 import Footer from "./footer"
 import cart_img from "./assets/img/cat.jpg"
-import { CiHeart } from "react-icons/ci";
-import { Fragment } from "react";
 const App = () => {
   let a = 22;
   return <div>
